@@ -1,0 +1,9 @@
+1. Ouvrir un terminal dans ce dossier
+2. Faire les commandes git suivantes :
+
+git init
+git remote add origin https://github.com/IMPAKTTFGS0912/scum-optimized.git
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git push -u origin main
